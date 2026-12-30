@@ -1,0 +1,3 @@
+*_SQUARER, right isoplane small aligned squares
+30, 0,0, .0625,.1082531755, .125,-.125
+90, 0,0, .0625,-.1082531755, .125,-.125
